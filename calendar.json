@@ -619,7 +619,10 @@
       "time": "19:30",
       "title": "Ζεύγη Όπεν",
       "category": "reg",
-      "independent": true,
+      "number": 4,
+      "group": 1,
+      "groupTotal": 5,
+      "independent": false,
       "simultaneous": false
     },
     {
@@ -721,7 +724,7 @@
       "time": "19:30",
       "title": "Ζεύγη Όπεν",
       "category": "reg",
-      "number": 4,
+      "number": 5,
       "group": 1,
       "groupTotal": 5,
       "independent": false,
@@ -953,14 +956,11 @@
     {
       "id": "event-98",
       "date": "2026-12-20",
-      "time": "19:30",
-      "title": "Ζεύγη Όπεν",
-      "category": "reg",
-      "number": 5,
-      "group": 1,
-      "groupTotal": 5,
-      "independent": false,
-      "simultaneous": false
+      "time": "18:00",
+      "title": "1η Μαθητική Ταυτόχρονο",
+      "category": "special",
+      "number": 1,
+      "total": 1
     },
     {
       "id": "event-99",
