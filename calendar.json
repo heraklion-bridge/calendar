@@ -136,7 +136,7 @@
     {
       "id": "event-17",
       "date": "2026-10-13",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 1,
@@ -176,7 +176,7 @@
     {
       "id": "event-21",
       "date": "2026-10-20",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 2,
@@ -228,7 +228,7 @@
     {
       "id": "event-26",
       "date": "2026-10-27",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 3,
@@ -275,7 +275,7 @@
     {
       "id": "event-31",
       "date": "2026-11-03",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 4,
@@ -337,7 +337,7 @@
     {
       "id": "event-37",
       "date": "2026-11-10",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 5,
@@ -450,7 +450,7 @@
     {
       "id": "event-48",
       "date": "2026-11-17",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 6,
@@ -548,7 +548,7 @@
     {
       "id": "event-57",
       "date": "2026-11-24",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 7,
@@ -601,6 +601,20 @@
     },
     {
       "id": "event-62",
+      "date": "2026-11-27",
+      "time": "",
+      "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-63",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-64",
       "date": "2026-11-29",
       "time": "19:30",
       "title": "Ζεύγη Όπεν",
@@ -609,7 +623,14 @@
       "simultaneous": false
     },
     {
-      "id": "event-63",
+      "id": "event-65",
+      "date": "2026-11-29",
+      "time": "",
+      "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-66",
       "date": "2026-11-30",
       "time": "19:00",
       "title": "Προχωρημένοι",
@@ -619,7 +640,7 @@
       "cycleNumber": 4
     },
     {
-      "id": "event-64",
+      "id": "event-67",
       "date": "2026-11-30",
       "time": "20:00",
       "title": "Ζεύγη 1-9",
@@ -631,7 +652,7 @@
       "simultaneous": true
     },
     {
-      "id": "event-65",
+      "id": "event-68",
       "date": "2026-12-01",
       "time": "17:20",
       "title": "Β ΕΤΟΣ 1",
@@ -641,9 +662,9 @@
       "cycleNumber": 1
     },
     {
-      "id": "event-66",
+      "id": "event-69",
       "date": "2026-12-01",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 8,
@@ -651,7 +672,7 @@
       "cycleNumber": 8
     },
     {
-      "id": "event-67",
+      "id": "event-70",
       "date": "2026-12-02",
       "time": "17:30",
       "title": "Αρχάριοι 2",
@@ -661,7 +682,7 @@
       "cycleNumber": 8
     },
     {
-      "id": "event-68",
+      "id": "event-71",
       "date": "2026-12-02",
       "time": "20:00",
       "title": "Ζεύγη Όπεν",
@@ -673,7 +694,7 @@
       "simultaneous": true
     },
     {
-      "id": "event-69",
+      "id": "event-72",
       "date": "2026-12-03",
       "time": "17:20",
       "title": "Β ΕΤΟΣ 2",
@@ -683,7 +704,7 @@
       "cycleNumber": 1
     },
     {
-      "id": "event-70",
+      "id": "event-73",
       "date": "2026-12-03",
       "time": "19:30",
       "title": "Ζεύγη 1-6",
@@ -695,7 +716,7 @@
       "simultaneous": false
     },
     {
-      "id": "event-71",
+      "id": "event-74",
       "date": "2026-12-06",
       "time": "19:30",
       "title": "Ζεύγη Όπεν",
@@ -707,7 +728,7 @@
       "simultaneous": false
     },
     {
-      "id": "event-72",
+      "id": "event-75",
       "date": "2026-12-07",
       "time": "19:00",
       "title": "Προχωρημένοι",
@@ -717,7 +738,7 @@
       "cycleNumber": 5
     },
     {
-      "id": "event-73",
+      "id": "event-76",
       "date": "2026-12-07",
       "time": "20:00",
       "title": "Ζεύγη 1-9",
@@ -729,7 +750,7 @@
       "simultaneous": true
     },
     {
-      "id": "event-74",
+      "id": "event-77",
       "date": "2026-12-08",
       "time": "17:20",
       "title": "Β ΕΤΟΣ 1",
@@ -739,9 +760,9 @@
       "cycleNumber": 2
     },
     {
-      "id": "event-75",
+      "id": "event-78",
       "date": "2026-12-08",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 9,
@@ -749,7 +770,7 @@
       "cycleNumber": 9
     },
     {
-      "id": "event-76",
+      "id": "event-79",
       "date": "2026-12-09",
       "time": "17:30",
       "title": "Αρχάριοι 2",
@@ -759,7 +780,7 @@
       "cycleNumber": 9
     },
     {
-      "id": "event-77",
+      "id": "event-80",
       "date": "2026-12-09",
       "time": "20:00",
       "title": "Ζεύγη Όπεν",
@@ -771,7 +792,7 @@
       "simultaneous": true
     },
     {
-      "id": "event-78",
+      "id": "event-81",
       "date": "2026-12-10",
       "time": "17:20",
       "title": "Β ΕΤΟΣ 2",
@@ -781,7 +802,7 @@
       "cycleNumber": 2
     },
     {
-      "id": "event-79",
+      "id": "event-82",
       "date": "2026-12-10",
       "time": "19:30",
       "title": "Ζεύγη 1-6",
@@ -793,21 +814,21 @@
       "simultaneous": false
     },
     {
-      "id": "event-80",
+      "id": "event-83",
       "date": "2026-12-11",
       "time": "",
       "title": "ΠΑΝ. ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
       "category": "external"
     },
     {
-      "id": "event-81",
+      "id": "event-84",
       "date": "2026-12-12",
       "time": "",
       "title": "ΠΑΝ. ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
       "category": "external"
     },
     {
-      "id": "event-82",
+      "id": "event-85",
       "date": "2026-12-13",
       "time": "19:30",
       "title": "Ζεύγη Όπεν",
@@ -816,14 +837,14 @@
       "simultaneous": false
     },
     {
-      "id": "event-83",
+      "id": "event-86",
       "date": "2026-12-13",
       "time": "",
       "title": "ΠΑΝ. ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
       "category": "external"
     },
     {
-      "id": "event-84",
+      "id": "event-87",
       "date": "2026-12-14",
       "time": "19:00",
       "title": "Προχωρημένοι",
@@ -833,7 +854,7 @@
       "cycleNumber": 6
     },
     {
-      "id": "event-85",
+      "id": "event-88",
       "date": "2026-12-14",
       "time": "20:00",
       "title": "Ζεύγη 1-9",
@@ -845,7 +866,7 @@
       "simultaneous": true
     },
     {
-      "id": "event-86",
+      "id": "event-89",
       "date": "2026-12-15",
       "time": "17:20",
       "title": "Β ΕΤΟΣ 1",
@@ -855,9 +876,9 @@
       "cycleNumber": 3
     },
     {
-      "id": "event-87",
+      "id": "event-90",
       "date": "2026-12-15",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 10,
@@ -865,7 +886,7 @@
       "cycleNumber": 1
     },
     {
-      "id": "event-88",
+      "id": "event-91",
       "date": "2026-12-16",
       "time": "17:30",
       "title": "Αρχάριοι 2",
@@ -875,7 +896,7 @@
       "cycleNumber": 1
     },
     {
-      "id": "event-89",
+      "id": "event-92",
       "date": "2026-12-16",
       "time": "20:00",
       "title": "Ζεύγη Όπεν",
@@ -887,7 +908,7 @@
       "simultaneous": true
     },
     {
-      "id": "event-90",
+      "id": "event-93",
       "date": "2026-12-17",
       "time": "17:20",
       "title": "Β ΕΤΟΣ 2",
@@ -897,7 +918,7 @@
       "cycleNumber": 3
     },
     {
-      "id": "event-91",
+      "id": "event-94",
       "date": "2026-12-17",
       "time": "19:30",
       "title": "Ζεύγη 1-6",
@@ -909,28 +930,28 @@
       "simultaneous": false
     },
     {
-      "id": "event-92",
+      "id": "event-95",
       "date": "2026-12-17",
       "time": "",
       "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ?ΝΙΚΗ",
       "category": "external"
     },
     {
-      "id": "event-93",
+      "id": "event-96",
       "date": "2026-12-18",
       "time": "",
       "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ?ΝΙΚΗ",
       "category": "external"
     },
     {
-      "id": "event-94",
+      "id": "event-97",
       "date": "2026-12-19",
       "time": "",
       "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ?ΝΙΚΗ",
       "category": "external"
     },
     {
-      "id": "event-95",
+      "id": "event-98",
       "date": "2026-12-20",
       "time": "19:30",
       "title": "Ζεύγη Όπεν",
@@ -942,14 +963,14 @@
       "simultaneous": false
     },
     {
-      "id": "event-96",
+      "id": "event-99",
       "date": "2026-12-20",
       "time": "",
       "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ?ΝΙΚΗ",
       "category": "external"
     },
     {
-      "id": "event-97",
+      "id": "event-100",
       "date": "2026-12-21",
       "time": "19:00",
       "title": "Προχωρημένοι",
@@ -959,7 +980,7 @@
       "cycleNumber": 7
     },
     {
-      "id": "event-98",
+      "id": "event-101",
       "date": "2026-12-21",
       "time": "20:00",
       "title": "Ζεύγη 1-9",
@@ -971,7 +992,7 @@
       "simultaneous": true
     },
     {
-      "id": "event-99",
+      "id": "event-102",
       "date": "2026-12-22",
       "time": "17:20",
       "title": "Β ΕΤΟΣ 1",
@@ -981,9 +1002,9 @@
       "cycleNumber": 4
     },
     {
-      "id": "event-100",
+      "id": "event-103",
       "date": "2026-12-22",
-      "time": "20:45",
+      "time": "19:45",
       "title": "Αρχάριοι 1",
       "category": "lesson",
       "number": 11,
@@ -991,7 +1012,7 @@
       "cycleNumber": 2
     },
     {
-      "id": "event-101",
+      "id": "event-104",
       "date": "2026-12-23",
       "time": "17:30",
       "title": "Αρχάριοι 2",
@@ -1001,7 +1022,7 @@
       "cycleNumber": 2
     },
     {
-      "id": "event-102",
+      "id": "event-105",
       "date": "2026-12-23",
       "time": "20:00",
       "title": "Ζεύγη Όπεν",
@@ -1010,28 +1031,28 @@
       "simultaneous": true
     },
     {
-      "id": "event-103",
+      "id": "event-106",
       "date": "2026-12-24",
       "time": "",
       "title": "ΑΡΓΙΑ",
       "category": "holiday"
     },
     {
-      "id": "event-104",
+      "id": "event-107",
       "date": "2026-12-25",
       "time": "",
       "title": "Χριστούγεννα",
       "category": "holiday"
     },
     {
-      "id": "event-105",
+      "id": "event-108",
       "date": "2026-12-26",
       "time": "",
       "title": "Σύναξη της Θεοτόκου",
       "category": "holiday"
     },
     {
-      "id": "event-106",
+      "id": "event-109",
       "date": "2026-12-27",
       "time": "18:30",
       "title": "ΕΟΡΤΑΣΤΙΚΗ",
@@ -1041,7 +1062,7 @@
       "grade": "4η"
     },
     {
-      "id": "event-107",
+      "id": "event-110",
       "date": "2026-12-28",
       "time": "20:00",
       "title": "Ζεύγη 1-9",
@@ -1050,7 +1071,7 @@
       "simultaneous": true
     },
     {
-      "id": "event-108",
+      "id": "event-111",
       "date": "2026-12-30",
       "time": "20:00",
       "title": "Ζεύγη Όπεν",
@@ -1059,7 +1080,7 @@
       "simultaneous": true
     },
     {
-      "id": "event-109",
+      "id": "event-112",
       "date": "2026-12-31",
       "time": "",
       "title": "ΑΡΓΙΑ",
