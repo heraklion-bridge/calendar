@@ -1,0 +1,86 @@
+rules_version = '2';
+
+// Κανόνες ασφαλείας Firestore για το ημερολόγιο ΟΜΗ (calendar.heraklion-bridge.gr).
+// Επικολλήστε τους στο Firebase Console → Firestore Database → Rules → Publish.
+//
+// ΜΙΑ ΑΛΛΑΓΗ ΠΡΙΝ ΤΟΥΣ ΧΡΗΣΙΜΟΠΟΙΗΣΕΤΕ: στη λίστα owners() βάλτε το email (ή τα emails) του υπεύθυνου,
+// με μικρά γράμματα. Οι υπόλοιποι διαχειριστές προστίθενται μετά από τη σελίδα /admin, χωρίς να πειράξετε τους κανόνες.
+//
+// Τι ισχύει:
+//  - Όλοι μπορούν να ΔΙΑΒΑΣΟΥΝ το δημοσιευμένο πρόγραμμα (lessons/public). Κανείς δεν μπορεί να το σβήσει.
+//  - Μόνο ιδιοκτήτες/διαχειριστές με επιβεβαιωμένο email Google μπορούν να το ΑΛΛΑΞΟΥΝ ή να δουν το ιδιωτικό πρόχειρο.
+//  - Το ιστορικό δημοσιεύσεων (lessons_history) το βλέπουν και το γράφουν μόνο διαχειριστές και δεν αλλάζει ποτέ.
+//  - Τη λίστα διαχειριστών (editors) την αλλάζουν μόνο οι ιδιοκτήτες.
+// Το να δημιουργήσει κάποιος λογαριασμό Google ΔΕΝ του δίνει καμία πρόσβαση: χρειάζεται να είναι στη λίστα.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function owners() {
+      return ['OWNER_EMAIL_HERE'];
+    }
+    function signedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+    function me() {
+      return request.auth.token.email.lower();
+    }
+    function isOwner() {
+      return signedIn() && me() in owners();
+    }
+    function isEditor() {
+      return isOwner()
+        || (signedIn() && exists(/databases/$(database)/documents/editors/$(me())));
+    }
+
+    // ---- Ημερολόγιο μαθημάτων & προγράμματος (calendar.heraklion-bridge.gr) ----
+    // lessons/private : το ΙΔΙΩΤΙΚΟ πρόχειρο της εφαρμογής διαχείρισης (καταχωρίσεις, σημειώσεις, εκκρεμότητες).
+    //                   Το διαβάζουν και το γράφουν ΜΟΝΟ διαχειριστές. Κάθε αποθήκευση αυξάνει το rev κατά 1,
+    //                   ώστε να μην αλληλοεπικαλύπτονται δύο άτομα που δουλεύουν ταυτόχρονα.
+    // lessons/public  : το ΔΗΜΟΣΙΕΥΜΕΝΟ πρόγραμμα (ό,τι βλέπει το κοινό). Το διαβάζουν όλοι, το γράφουν διαχειριστές.
+    match /lessons/private {
+      allow read: if isEditor();
+      allow create: if isEditor()
+        && request.resource.data.keys().hasOnly(['json', 'rev', 'updatedAt', 'updatedBy'])
+        && request.resource.data.json is string && request.resource.data.json.size() <= 950000
+        && request.resource.data.rev == 1
+        && request.resource.data.updatedBy == me()
+        && request.resource.data.updatedAt == request.time;
+      allow update: if isEditor()
+        && request.resource.data.keys().hasOnly(['json', 'rev', 'updatedAt', 'updatedBy'])
+        && request.resource.data.json is string && request.resource.data.json.size() <= 950000
+        && request.resource.data.rev == resource.data.rev + 1
+        && request.resource.data.updatedBy == me()
+        && request.resource.data.updatedAt == request.time;
+      allow delete: if false;
+    }
+
+    match /lessons/public {
+      allow get: if true;       // μόνο ανάγνωση αυτού του εγγράφου (όχι λίστες/αναζητήσεις)
+      allow create, update: if isEditor()
+        && request.resource.data.keys().hasOnly(['json', 'cutoff', 'updatedAt', 'updatedBy'])
+        && request.resource.data.json is string && request.resource.data.json.size() <= 950000
+        && request.resource.data.cutoff is string
+        && request.resource.data.updatedBy == me()
+        && request.resource.data.updatedAt == request.time;
+      allow delete: if false;
+    }
+
+    // Αντίγραφο κάθε δημοσίευσης (για επαναφορά). Δεν αλλάζει ποτέ μετά τη δημιουργία του.
+    match /lessons_history/{id} {
+      allow read: if isEditor();
+      allow create: if isEditor()
+        && request.resource.data.keys().hasOnly(['json', 'snapshot', 'cutoff', 'publishedAt', 'publishedBy'])
+        && request.resource.data.json is string && request.resource.data.json.size() <= 950000
+        && request.resource.data.snapshot is string && request.resource.data.snapshot.size() <= 950000
+        && request.resource.data.publishedBy == me()
+        && request.resource.data.publishedAt == request.time;
+      allow update, delete: if false;
+    }
+
+    match /editors/{email} {
+      allow get: if signedIn() && (email == me() || isOwner());
+      allow list, create, update, delete: if isOwner();
+    }
+  }
+}
