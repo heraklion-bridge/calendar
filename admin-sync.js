@@ -219,7 +219,7 @@ if (!cfg || !cfg.projectId) {
   /* Τοπική λειτουργία (δεν έχει ρυθμιστεί Firebase): όπως πριν, μόνο στον browser αυτής της συσκευής. */
   window.OMH = {
     publish: async () => { throw new Error('Δεν έχει ρυθμιστεί το Firebase (firebase-config.js)'); },
-    fetchPublic: () => fetch('../calendar.json?check=' + Date.now(), { cache: 'no-store', credentials: 'omit' }).then((r) => { if (!r.ok) throw Error('HTTP ' + r.status); return r.json(); })
+    fetchPublic: async () => { throw new Error('Δεν έχει ρυθμιστεί το Firebase (firebase-config.js)'); }
   };
   $('syncText').textContent = 'Τοπική λειτουργία χωρίς σύνδεση: τα στοιχεία αποθηκεύονται μόνο σε αυτόν τον browser. Δεν υπάρχει συγχρονισμός ούτε δημοσίευση online.';
   $('syncText').className = 'syncText busy'; $('syncHistory').hidden = true; $('syncOut').hidden = true; $('syncEditors').hidden = true;
@@ -227,7 +227,7 @@ if (!cfg || !cfg.projectId) {
 } else {
   window.OMH = {
     publish,
-    fetchPublic: () => window.OMH_PUBLIC_FETCH().then((p) => { if (!p) throw new Error('Δεν βρέθηκε δημοσιευμένο πρόγραμμα online'); return p; })
+    fetchPublic: () => window.OMH_PUBLIC_FETCH(0, true).then((p) => { if (!p) throw new Error('Δεν βρέθηκε δημοσιευμένο πρόγραμμα online'); return p; })
   };
   const app = initializeApp(cfg);
   auth = getAuth(app); db = getFirestore(app); PRIV = doc(db, 'lessons', 'private');
