@@ -5,7 +5,7 @@ window.OMH_PUBLIC_FETCH = function (timeoutMs) {
   var c = window.FIREBASE_CONFIG;
   if (!c || !c.projectId || !c.apiKey || typeof fetch !== 'function') return Promise.resolve(null);
   var url = 'https://firestore.googleapis.com/v1/projects/' + encodeURIComponent(c.projectId) +
-    '/databases/(default)/documents/lessons/public?key=' + encodeURIComponent(c.apiKey) + '&check=' + Date.now();
+    '/databases/(default)/documents/lessons/public?key=' + encodeURIComponent(c.apiKey);   // ΟΧΙ επιπλέον παράμετροι: το Google API απορρίπτει άγνωστες (HTTP 400)
   var ctl = typeof AbortController === 'function' ? new AbortController() : null;
   var timer = ctl ? setTimeout(function () { ctl.abort(); }, timeoutMs || 6000) : null;
   return fetch(url, ctl ? { signal: ctl.signal, cache: 'no-store' } : { cache: 'no-store' }).then(function (r) {
